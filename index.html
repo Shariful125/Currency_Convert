@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finnish Driving Rules</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Finnish Driving Rules</h1>
+        <p>A quick guide to driving in Finland</p>
+    </header>
+
+    <main>
+        <div class="tabs">
+            <button class="tablinks active" onclick="openTab(event, 'General')">General Rules</button>
+            <button class="tablinks" onclick="openTab(event, 'Speed')">Speed Limits</button>
+            <button class="tablinks" onclick="openTab(event, 'Winter')">Winter Driving</button>
+            <button class="tablinks" onclick="openTab(event, 'Alcohol')">Alcohol Limits</button>
+            <button class="tablinks" onclick="openTab(event, 'Other')">Other Info</button>
+        </div>
+
+        <div id="General" class="tabcontent" style="display: block;">
+            <h2>General Rules</h2>
+            <ul>
+                <li><strong>Headlights:</strong> Headlights must be used at all times, day and night, regardless of the season or weather conditions.</li>
+                <li><strong>Right of Way:</strong> You must give way to traffic coming from the right at intersections where there are no traffic lights or signs indicating otherwise.</li>
+                <li><strong>Seatbelts:</strong> Seatbelts are mandatory for all passengers, both in the front and back seats. Children under 135cm must use appropriate child safety seats.</li>
+                <li><strong>Mobile Phones:</strong> Using a mobile phone without a hands-free device while driving is strictly prohibited.</li>
+                <li><strong>Driving License:</strong> You must carry a valid driving license, car registration papers, and insurance documents with you.</li>
+            </ul>
+        </div>
+
+        <div id="Speed" class="tabcontent">
+            <h2>Speed Limits</h2>
+            <p>Unless indicated otherwise by road signs, the general speed limits are:</p>
+            <ul>
+                <li><strong>Built-up areas (cities/towns):</strong> 50 km/h (often reduced to 30 km/h or 40 km/h in residential areas or near schools).</li>
+                <li><strong>Outside built-up areas (open roads):</strong> 80 km/h.</li>
+                <li><strong>Major highways:</strong> 100 km/h.</li>
+                <li><strong>Motorways:</strong> 120 km/h in summer.</li>
+            </ul>
+            <p><em>Note:</em> Speed limits are generally lowered during the winter (e.g., 100 km/h on motorways and 80 km/h on other main roads) to ensure safety.</p>
+        </div>
+
+        <div id="Winter" class="tabcontent">
+            <h2>Winter Driving</h2>
+            <ul>
+                <li><strong>Winter Tyres:</strong> Winter tyres (studded or non-studded) are mandatory from the 1st of November to the 31st of March if weather or road conditions require them. Studded tyres may be used from November 1st until the first Monday after Easter, or longer if weather conditions demand.</li>
+                <li><strong>Engine Heater:</strong> It is highly recommended to use an engine block heater when the temperature drops below freezing.</li>
+                <li><strong>Snow Clearing:</strong> Before driving, all windows and mirrors must be completely cleared of snow and ice. The roof of the car should also be cleared to prevent snow from blinding drivers behind you.</li>
+                <li><strong>Elk and Reindeer:</strong> Be very cautious of elk (moose) and reindeer, especially at dawn and dusk. Pay attention to warning signs. If you hit an elk or reindeer, you are required by law to report it to the police immediately (call 112).</li>
+            </ul>
+        </div>
+
+        <div id="Alcohol" class="tabcontent">
+            <h2>Alcohol Limits</h2>
+            <ul>
+                <li><strong>Limit:</strong> Finland has a strict policy on drink-driving. The legal blood alcohol limit is <strong>0.05%</strong> (0.5 per mille).</li>
+                <li><strong>Aggravated Drunk Driving:</strong> A blood alcohol level of <strong>0.12%</strong> (1.2 per mille) or more is considered aggravated drunk driving.</li>
+                <li><strong>Penalties:</strong> Penalties for exceeding these limits are severe and can include hefty fines, suspension of your driving license, and even imprisonment. Random breathalyser tests by the police are common.</li>
+            </ul>
+        </div>
+
+        <div id="Other" class="tabcontent">
+            <h2>Other Important Information</h2>
+            <ul>
+                <li><strong>Emergency Number:</strong> The general emergency number in Finland is <strong>112</strong>.</li>
+                <li><strong>Zebra Crossings:</strong> Drivers must give way to pedestrians at zebra crossings (crosswalks).</li>
+                <li><strong>Trams:</strong> Trams have the right of way. You must give way to trams.</li>
+                <li><strong>Tolls:</strong> There are currently no road tolls in Finland.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Finnish Driving Rules Guide</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
