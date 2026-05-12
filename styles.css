@@ -5,6 +5,8 @@
     --text-color: #333333;
     --border-color: #dddddd;
     --hover-color: #e0e0e0;
+    --correct-color: #4CAF50;
+    --incorrect-color: #f44336;
 }
 
 body {
@@ -39,77 +41,96 @@ header p {
 main {
     max-width: 800px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 2rem;
     background-color: var(--secondary-color);
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    overflow: hidden;
 }
 
-/* Style the tab */
-.tabs {
-    overflow: hidden;
-    border-bottom: 1px solid var(--border-color);
-    background-color: var(--background-color);
+#quiz-container {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
 }
 
-/* Style the buttons inside the tab */
-.tabs button {
-    background-color: inherit;
-    float: left;
-    border: none;
-    outline: none;
-    cursor: pointer;
-    padding: 14px 16px;
-    transition: 0.3s;
-    font-size: 1rem;
-    font-weight: bold;
-    color: var(--text-color);
-    flex-grow: 1;
+#question {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
     text-align: center;
 }
 
-/* Change background color of buttons on hover */
-.tabs button:hover {
-    background-color: var(--hover-color);
+.btn-grid {
+    display: grid;
+    grid-template-columns: repeat(1, auto);
+    gap: 10px;
+    width: 100%;
 }
 
-/* Create an active/current tablink class */
-.tabs button.active {
-    background-color: var(--secondary-color);
-    border-bottom: 3px solid var(--primary-color);
-    color: var(--primary-color);
+.btn {
+    background-color: var(--background-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+    padding: 15px;
+    color: var(--text-color);
+    outline: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
 }
 
-/* Style the tab content */
-.tabcontent {
-    display: none;
-    padding: 2rem;
-    border-top: none;
-    animation: fadeEffect 0.5s;
+.btn:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
 }
 
-/* Fade in tabs */
-@keyframes fadeEffect {
-    from {opacity: 0;}
-    to {opacity: 1;}
+.btn.correct {
+    background-color: var(--correct-color);
+    border-color: var(--correct-color);
+    color: white;
 }
 
-.tabcontent h2 {
-    color: var(--primary-color);
-    margin-top: 0;
-    border-bottom: 2px solid var(--background-color);
-    padding-bottom: 0.5rem;
+.btn.wrong {
+    background-color: var(--incorrect-color);
+    border-color: var(--incorrect-color);
+    color: white;
 }
 
-.tabcontent ul {
-    padding-left: 20px;
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
 }
 
-.tabcontent li {
-    margin-bottom: 1rem;
+.next-btn {
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.next-btn:hover {
+    background-color: #001a40;
+}
+
+.hide {
+    display: none !important;
+}
+
+#results-container {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+#score-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
 
 footer {
@@ -118,16 +139,4 @@ footer {
     margin-top: 2rem;
     color: #666;
     font-size: 0.9rem;
-}
-
-/* Responsive adjustments */
-@media (max-width: 600px) {
-    .tabs button {
-        padding: 10px;
-        font-size: 0.9rem;
-    }
-
-    .tabcontent {
-        padding: 1rem;
-    }
 }
